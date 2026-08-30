@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow & Co. | Beauty & Skincare</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Glow <span>&</span> Co.</div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="small-title">WELCOME TO GLOW & CO.</p>
+
+            <h1>Your Everyday<br>
+                <span>Glow Starts Here.</span>
+            </h1>
+
+            <p>
+                Discover simple and effective beauty essentials
+                created to make your everyday skincare routine special.
+            </p>
+
+            <a href="#products" class="btn">SHOP NOW</a>
+        </div>
+
+    </section>
+
+
+    <!-- Why Choose Us -->
+    <section class="features">
+
+        <div class="feature">
+            <div class="feature-icon">🌿</div>
+            <h3>Skin-Friendly</h3>
+            <p>Thoughtfully selected ingredients for your daily routine.</p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">✨</div>
+            <h3>Everyday Glow</h3>
+            <p>Simple beauty essentials made for everyday use.</p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">💗</div>
+            <h3>Made With Care</h3>
+            <p>Beauty products designed with love and attention.</p>
+        </div>
+
+    </section>
+
+
+    <!-- Products -->
+    <section class="products-section" id="products">
+
+        <div class="section-heading">
+            <p>OUR COLLECTION</p>
+            <h2>Beauty Essentials</h2>
+            <span>Find your new everyday favourites.</span>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter active" onclick="filterProducts('all')">All</button>
+            <button class="filter" onclick="filterProducts('face')">Face Care</button>
+            <button class="filter" onclick="filterProducts('lip')">Lip Care</button>
+            <button class="filter" onclick="filterProducts('body')">Body Care</button>
+        </div>
+
+
+        <div class="product-grid">
+
+            <div class="product-card" data-category="face">
+                <div class="product-image serum">✨</div>
+                <div class="product-info">
+                    <p>FACE CARE</p>
+                    <h3>Glow Hydrating Serum</h3>
+                    <span>₹699</span>
+                    <button onclick="addToCart('Glow Hydrating Serum')">
+                        Add to Bag
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="product-card" data-category="face">
+                <div class="product-image moisturizer">🌸</div>
+                <div class="product-info">
+                    <p>FACE CARE</p>
+                    <h3>Daily Dew Moisturizer</h3>
+                    <span>₹599</span>
+                    <button onclick="addToCart('Daily Dew Moisturizer')">
+                        Add to Bag
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="product-card" data-category="face">
+                <div class="product-image cleanser">🫧</div>
+                <div class="product-info">
+                    <p>FACE CARE</p>
+                    <h3>Gentle Face Cleanser</h3>
+                    <span>₹449</span>
+                    <button onclick="addToCart('Gentle Face Cleanser')">
+                        Add to Bag
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="product-card" data-category="lip">
+                <div class="product-image lip">💄</div>
+                <div class="product-info">
+                    <p>LIP CARE</p>
+                    <h3>Soft Tint Lip Balm</h3>
+                    <span>₹299</span>
+                    <button onclick="addToCart('Soft Tint Lip Balm')">
+                        Add to Bag
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="product-card" data-category="body">
+                <div class="product-image lotion">🌷</div>
+                <div class="product-info">
+                    <p>BODY CARE</p>
+                    <h3>Body Glow Lotion</h3>
+                    <span>₹499</span>
+                    <button onclick="addToCart('Body Glow Lotion')">
+                        Add to Bag
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="product-card" data-category="body">
+                <div class="product-image scrub">🧴</div>
+                <div class="product-info">
+                    <p>BODY CARE</p>
+                    <h3>Velvet Body Scrub</h3>
+                    <span>₹549</span>
+                    <button onclick="addToCart('Velvet Body Scrub')">
+                        Add to Bag
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section class="about" id="about">
+
+        <div class="about-image">
+            <div class="about-circle">GLOW</div>
+        </div>
+
+        <div class="about-content">
+
+            <p class="small-title">OUR STORY</p>
+
+            <h2>Beauty That Feels<br>
+                <span>Like You.</span>
+            </h2>
+
+            <p>
+                Glow & Co. was created with one simple idea:
+                beauty should feel effortless.
+            </p>
+
+            <p>
+                Our collection brings together everyday skincare
+                and beauty essentials that fit naturally into your routine.
+            </p>
+
+            <a href="#contact" class="btn">LEARN MORE</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Reviews -->
+    <section class="reviews" id="reviews">
+
+        <div class="section-heading">
+            <p>LOVE FROM OUR COMMUNITY</p>
+            <h2>What Our Customers Say</h2>
+        </div>
+
+        <div class="review-container">
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "The products are so easy to add to my daily routine.
+                    I absolutely love the Glow & Co. collection!"
+                </p>
+                <h4>— Ananya</h4>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "Beautiful packaging and such a lovely brand.
+                    The moisturizer has become my favourite."
+                </p>
+                <h4>— Riya</h4>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "I love how simple and elegant everything feels.
+                    Definitely coming back for more!"
+                </p>
+                <h4>— Meera</h4>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+
+        <p class="small-title">STAY GLOWING</p>
+
+        <h2>Join the Glow Club ✨</h2>
+
+        <p>
+            Get beauty tips, new launches and exclusive offers.
+        </p>
+
+        <div class="newsletter-form">
+            <input type="email" id="email" placeholder="Enter your email">
+            <button onclick="subscribe()">SUBSCRIBE</button>
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+
+        <div class="section-heading">
+            <p>GET IN TOUCH</p>
+            <h2>We'd Love to Hear From You</h2>
+        </div>
+
+        <form class="contact-form" onsubmit="submitForm(event)">
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+
+            <button type="submit" class="btn">SEND MESSAGE</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-logo">Glow <span>&</span> Co.</div>
+
+        <p>Glow Naturally. Feel Confident.</p>
+
+        <div class="socials">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Pinterest</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 Glow & Co. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
